@@ -1,0 +1,74 @@
+*{box-sizing:border-box}
+:root{--accent:#037957;--line:#dae9e3;--muted:#61716b;--ink:#162d26}
+body{margin:0;color:var(--ink);font:15px Arial,sans-serif;display:flex;height:100dvh}
+button,input{font:inherit;color:inherit;border:0;background:none;min-width:0}
+button,.logo,header,.row,label,small,#tools{display:flex;align-items:center;gap:9px}
+button{justify-content:center;cursor:pointer;padding:9px;border-radius:8px;color:#50625c;flex-shrink:0}
+button:hover,.active{background:#d5f4e9;color:var(--accent)}
+button:disabled{opacity:.55}
+[hidden]{display:none!important}
+aside{background:#f3f8f6;width:322px;flex-shrink:0;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:0 20px}
+header{height:74px;flex-shrink:0}
+aside header,.row{justify-content:space-between}
+.logo{font:bold 25px Arial,serif;letter-spacing:-1px}
+.logo svg,nav svg,li::marker{color:var(--accent)}
+.primary{background:var(--accent);color:white;height:44px;font-weight:bold;border-radius:11px}
+.primary:hover{background:#00664b;color:white}
+label{background:white;border:1px solid var(--line);border-radius:11px;padding:12px;color:var(--muted);margin:12px 0 17px}
+label:focus-within{border-color:var(--accent)}
+input{padding:0;outline:none;width:100%}
+.row{font-size:14px;margin-bottom:8px}
+#count{color:var(--muted);font-weight:400;margin-left:4px}
+nav{overflow:auto;color:var(--muted);padding-bottom:25px}
+nav button{display:block;width:100%;text-align:left;padding:17px 15px;position:relative;margin-bottom:5px;border-radius:12px}
+nav button:hover{background:#e3f2ec}
+nav strong,nav span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav strong{font-size:16px;letter-spacing:-.3px;color:var(--ink);padding-right:14px}
+nav span{font-size:14px;margin:9px 0 12px}
+nav time{font-size:12px;color:var(--muted)}
+nav svg{position:absolute;right:11px;top:17px;transform:rotate(30deg)}
+.chosen,.chosen:hover{background:#d6f3e7}
+.chosen strong{color:#00593d}
+main,section{display:flex;flex-direction:column;min-width:0;min-height:0;flex:1}
+main header{border-bottom:1px solid var(--line);padding:0 4%}
+#status{margin-right:auto;font-size:13px;color:var(--muted);padding-left:0}
+#status svg{color:#218266}
+#status.error,#remove:hover,form button:last-child{color:#b62549}
+#tools{margin:18px auto 0;max-width:96%;padding:5px;border:1px solid var(--line);border-radius:13px;gap:2px;box-shadow:0 2px 6px #30295607;flex-wrap:wrap;justify-content:center}
+.group{margin-left:13px;position:relative}
+.group:before{content:'';position:absolute;left:-8px;height:18px;width:1px;background:var(--line)}
+article{flex:1;overflow:auto;padding:clamp(28px,6vh,75px) max(6%,(100% - 720px)/2) 32px}
+small,footer{font-size:13px;color:var(--muted)}
+#title{font:700 clamp(26px,3vw,42px)/1.4 Arial,sans-serif;letter-spacing:-.9px;margin:13px 0 4px}
+.tiptap{outline:0;min-height:30vh;line-height:1.75;font-size:17px;overflow-wrap:anywhere;color:#293e36}
+.tiptap p{margin:12px 0}
+.tiptap h2{font-size:23px;margin:26px 0 8px;letter-spacing:-.6px}
+.tiptap li p{margin:3px 0}
+ul,ol{padding-left:24px;margin:10px 0}
+li{padding-left:5px}
+blockquote{border-left:3px solid #04a474;background:#effaf5;padding:3px 19px;margin:24px 0;border-radius:0 9px 9px 0;font:italic 18px/1.6 Arial,sans-serif;color:#23614e}
+code{background:#eaf5ee;padding:3px;border-radius:5px}
+pre{white-space:pre-wrap;background:#eaf5ee;padding:16px}
+.tiptap p:only-child:has(>br:only-child):before{content:'Начните писать…';color:#9996ab;float:left;height:0;pointer-events:none}
+footer{padding:16px 5%;border-top:1px solid var(--line);white-space:pre}
+dialog{border:none;border-radius:18px;padding:24px;color:var(--ink)}
+dialog::backdrop{background:#18142c55}
+dialog h2{margin-top:0}
+form{display:flex;justify-content:end}
+#empty{text-align:center;margin:auto}
+#empty button{width:100%}
+.collapsed aside,body:not(.collapsed) #open{display:none}
+@media(max-width:760px){
+ aside{width:100%}
+ body:not(.collapsed) main{display:none}
+ header{height:56px}
+ #tools{margin-top:9px;gap:0}
+ #tools button{padding:8px}
+ .group{margin-left:0}
+ .group:before{display:none}
+ article{padding:24px 5%}
+ .tiptap{font-size:16px}
+ #title{font-size:22px}
+ footer{padding:10px 5%}
+}
+.chosen{box-shadow:inset 3px 0 #04a474}.logo svg{color:#04a474}

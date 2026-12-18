@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заметки</title>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<aside>
+<header><span class="logo">Заметки</span><button id="close" title="Скрыть список"></button></header>
+<button id="add" class="primary" disabled>Новая заметка</button>
+<label id="search"><input id="query" type="search" placeholder="Поиск по заметкам" aria-label="Поиск по заметкам"></label>
+<div class="row"><strong>Все заметки <span id="count"></span></strong><button id="sort" title="Сначала старые"></button></div>
+<nav></nav>
+</aside>
+<main>
+<header><button id="open" title="Показать список"></button><button id="status" aria-live="polite">Загрузка…</button>
+<button id="pin" title="Закрепить"></button><button id="remove" title="Удалить"></button></header>
+<section hidden>
+<div id="tools"></div>
+<article>
+<small></small>
+<input id="title" maxlength="120" placeholder="Без названия" aria-label="Название">
+<div id="editor"></div>
+</article>
+<footer></footer>
+</section>
+<div id="empty" hidden><h2>Пока нет заметок</h2><button class="primary">Создать заметку</button></div>
+</main>
+<dialog><h2>Удалить заметку?</h2><p>Восстановить её не получится.</p><form method="dialog"><button>Отмена</button><button value="yes">Удалить</button></form></dialog>
+</body></html>
